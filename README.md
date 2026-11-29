@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 14,775 · **Forks**: 3,091 · **Open issues**: 1,956 · **Contributors**: 463
+- **Stars**: 14,775 · **Forks**: 3,091 · **Open issues**: 1,956 · **Contributors**: 462
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 15 | 16 | 0 | 16 | 89 |
-| last60d | 2026-09-29 | 2 | 68 | 20 | 1 | 19 | 566 |
-| 90d | 2026-08-30 | 2 | 151 | 34 | 4 | 24 | 1071 |
-| last180d | 2026-06-01 | 10 | 326 | 38 | 26 | 28 | 1519 |
-| 360d | 2025-12-03 | 10 | 379 | 43 | 53 | 31 | 1906 |
-| last720d | 2024-12-08 | 10 | 426 | 43 | 101 | 39 | 2029 |
+| 30d | 2026-10-30 | 0 | 11 | 17 | 0 | 16 | 16 |
+| last60d | 2026-09-30 | 2 | 65 | 21 | 1 | 19 | 318 |
+| 90d | 2026-08-31 | 2 | 148 | 35 | 4 | 24 | 920 |
+| last180d | 2026-06-02 | 10 | 325 | 39 | 23 | 28 | 1493 |
+| 360d | 2025-12-04 | 10 | 379 | 44 | 53 | 31 | 1892 |
+| last720d | 2024-12-09 | 10 | 426 | 44 | 99 | 39 | 2029 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for nltk lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:33:39Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:14:17Z._
