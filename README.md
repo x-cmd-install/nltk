@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 11 | 17 | 0 | 16 | 16 |
-| last60d | 2026-09-30 | 2 | 65 | 21 | 1 | 19 | 318 |
-| 90d | 2026-08-31 | 2 | 148 | 35 | 4 | 24 | 920 |
-| last180d | 2026-06-02 | 10 | 325 | 39 | 23 | 28 | 1493 |
-| 360d | 2025-12-04 | 10 | 379 | 44 | 53 | 31 | 1892 |
-| last720d | 2024-12-09 | 10 | 426 | 44 | 99 | 39 | 2029 |
+| 30d | 2026-10-31 | 0 | 11 | 17 | 0 | 16 | 16 |
+| last60d | 2026-10-01 | 2 | 56 | 21 | 1 | 19 | 318 |
+| 90d | 2026-09-01 | 2 | 125 | 35 | 4 | 24 | 920 |
+| last180d | 2026-06-03 | 10 | 324 | 39 | 23 | 28 | 1493 |
+| 360d | 2025-12-05 | 10 | 379 | 44 | 53 | 31 | 1892 |
+| last720d | 2024-12-10 | 10 | 426 | 44 | 99 | 39 | 2029 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for nltk lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:14:17Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T10:36:25Z._
