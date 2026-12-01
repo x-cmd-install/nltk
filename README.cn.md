@@ -26,13 +26,13 @@ x install nltk
 
 ## OpenSSF Scorecard 评分
 
-总评分: **5.1 / 10**
+总评分: **5.7 / 10**
 
 评分最低的几项:
 
-- **Code-Review** (3/10) — Found 5/13 approved changesets -- score normalized to 3
 - **Packaging** (-1/10) — packaging workflow not detected
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Fuzzing** (0/10) — project is not fuzzed
 
 ## 源代码
 
@@ -48,22 +48,22 @@ x install nltk
 
 ## 流行度
 
-- **Star**: 14,775 · **Fork**: 3,091 · **开放 issue**: 1,956 · **贡献者**: 462
+- **Star**: 14,775 · **Fork**: 3,093 · **开放 issue**: 1,956 · **贡献者**: 462
 
 ## 累计统计
 
-- **发布数**: 10 · **已合并 PR**: 1645 · **开放 PR**: 44 · **已关闭 issue**: 1755 · **开放 issue**: 201 · **提交数**: 16737
+- **发布数**: 10 · **已合并 PR**: 1645 · **开放 PR**: 46 · **已关闭 issue**: 1755 · **开放 issue**: 201 · **提交数**: 16737
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 11 | 17 | 0 | 16 | 16 |
-| last60d | 2026-10-01 | 2 | 56 | 21 | 1 | 19 | 318 |
-| 90d | 2026-09-01 | 2 | 125 | 35 | 4 | 24 | 920 |
-| last180d | 2026-06-03 | 10 | 324 | 39 | 23 | 28 | 1493 |
-| 360d | 2025-12-05 | 10 | 379 | 44 | 53 | 31 | 1892 |
-| last720d | 2024-12-10 | 10 | 426 | 44 | 99 | 39 | 2029 |
+| 30d | 2026-11-01 | 0 | 11 | 18 | 0 | 15 | 16 |
+| last60d | 2026-10-02 | 2 | 56 | 23 | 1 | 19 | 318 |
+| 90d | 2026-09-02 | 2 | 123 | 37 | 4 | 24 | 920 |
+| last180d | 2026-06-04 | 10 | 323 | 41 | 23 | 28 | 1493 |
+| 360d | 2025-12-06 | 10 | 379 | 46 | 53 | 31 | 1892 |
+| last720d | 2024-12-11 | 10 | 426 | 46 | 99 | 39 | 2029 |
 
 ## Release 资产
 
@@ -81,4 +81,4 @@ nltk 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T10:36:26Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T18:27:02Z._
