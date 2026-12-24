@@ -14,11 +14,11 @@ x install nltk
 
 ## Code insight
 
-Total: **217,206** lines of code across **756** files in the top 5 languages.
+Total: **217,269** lines of code across **756** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 213,846 | 20,458 | 35,719 | 735 |
+| Python | 213,909 | 20,464 | 35,732 | 735 |
 | Json | 1,094 | 0 | 0 | 2 |
 | ReStructuredText | 901 | 0 | 428 | 13 |
 | Html | 665 | 18 | 49 | 3 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v3.10.4` (2026-10-21)
-- **Last commit**: 2026-12-07
+- **Last commit**: 2026-12-23
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 14,788 · **Forks**: 3,132 · **Open issues**: 1,965 · **Contributors**: 463
+- **Stars**: 14,788 · **Forks**: 3,142 · **Open issues**: 1,965 · **Contributors**: 464
 
 ## Totals (cumulative)
 
-- **Releases**: 10 · **Merged PRs**: 1647 · **Open PRs**: 75 · **Closed issues**: 1758 · **Open issues**: 207 · **Commits**: 16739
+- **Releases**: 10 · **Merged PRs**: 1647 · **Open PRs**: 82 · **Closed issues**: 1758 · **Open issues**: 207 · **Commits**: 16740
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 2 | 36 | 2 | 13 | 5 |
-| last60d | 2026-10-24 | 0 | 22 | 48 | 2 | 22 | 96 |
-| 90d | 2026-09-24 | 2 | 81 | 54 | 4 | 28 | 738 |
-| last180d | 2026-06-26 | 9 | 249 | 70 | 21 | 34 | 1440 |
-| 360d | 2025-12-28 | 10 | 374 | 75 | 49 | 37 | 1840 |
-| last720d | 2025-01-02 | 10 | 426 | 75 | 98 | 45 | 2027 |
+| 30d | 2026-11-24 | 0 | 2 | 43 | 2 | 13 | 7 |
+| last60d | 2026-10-25 | 0 | 22 | 55 | 2 | 22 | 98 |
+| 90d | 2026-09-25 | 2 | 81 | 60 | 4 | 26 | 740 |
+| last180d | 2026-06-27 | 9 | 249 | 77 | 21 | 34 | 1442 |
+| 360d | 2025-12-29 | 10 | 374 | 82 | 49 | 37 | 1842 |
+| last720d | 2025-01-03 | 10 | 426 | 82 | 97 | 45 | 2028 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for nltk lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:33:53Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:36:48Z._
