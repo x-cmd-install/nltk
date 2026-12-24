@@ -1,3 +1,17 @@
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: nltk
+  binnames:
+    - python3-nltk
+  visiblename: nltk
+  version: 3.10.3
+  origversion: 3.10.3-1
+  status: unique
+  maintainers:
+    - debian-science-maintainers@lists.alioth.debian.org
+    - lumin@debian.org
+  categories:
+    - misc
 - repo: kali_rolling
   subrepo: main
   srcname: nltk
@@ -12,8 +26,8 @@
     - lumin@debian.org
   categories:
     - misc
-- repo: devuan_unstable
-  subrepo: unstable/main
+- repo: raspbian_testing
+  subrepo: main
   srcname: nltk
   binnames:
     - python3-nltk
@@ -54,20 +68,6 @@
     - lumin@debian.org
   categories:
     - misc
-- repo: raspbian_testing
-  subrepo: main
-  srcname: nltk
-  binnames:
-    - python3-nltk
-  visiblename: nltk
-  version: 3.10.3
-  origversion: 3.10.3-1
-  status: unique
-  maintainers:
-    - debian-science-maintainers@lists.alioth.debian.org
-    - lumin@debian.org
-  categories:
-    - misc
 - repo: ubuntu_26_10
   subrepo: stonking/universe
   srcname: nltk
@@ -96,21 +96,6 @@
     - lumin@debian.org
   categories:
     - universe/python
-- repo: deepin_25
-  subrepo: main
-  srcname: nltk
-  binnames:
-    - python3-nltk
-  visiblename: nltk
-  version: 3.8.1
-  origversion: 3.8.1-1
-  status: outdated
-  maintainers:
-    - debian-science-maintainers@lists.alioth.debian.org
-    - lumin@debian.org
-  categories:
-    - science
-  vulnerable: true
 - repo: devuan_4_0
   subrepo: chimaera/main
   srcname: nltk
@@ -126,6 +111,126 @@
   categories:
     - misc
   vulnerable: true
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: nltk
+  binnames:
+    - python3-nltk
+  visiblename: nltk
+  version: 3.9.1
+  origversion: 3.9.1-2
+  status: outdated
+  maintainers:
+    - debian-science-maintainers@lists.alioth.debian.org
+    - lumin@debian.org
+  categories:
+    - misc
+  vulnerable: true
+- repo: parrot
+  subrepo: parrot/main
+  srcname: nltk
+  binnames:
+    - python3-nltk
+  visiblename: nltk
+  version: 3.9.1
+  origversion: 3.9.1-2
+  status: outdated
+  maintainers:
+    - debian-science-maintainers@lists.alioth.debian.org
+    - lumin@debian.org
+  categories:
+    - misc
+  vulnerable: true
+- repo: pureos_byzantium
+  subrepo: byzantium/main
+  srcname: nltk
+  binnames:
+    - python3-nltk
+  visiblename: nltk
+  version: "3.5"
+  origversion: 3.5-1
+  status: outdated
+  maintainers:
+    - debian-science-maintainers@lists.alioth.debian.org
+    - lumin@debian.org
+  categories:
+    - python
+  vulnerable: true
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: nltk
+  binnames:
+    - python3-nltk
+  visiblename: nltk
+  version: 3.9.1
+  origversion: 3.9.1-2
+  status: outdated
+  maintainers:
+    - debian-science-maintainers@lists.alioth.debian.org
+    - lumin@debian.org
+  categories:
+    - python
+  vulnerable: true
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: nltk
+  binnames:
+    - python3-nltk
+  visiblename: nltk
+  version: "3.8"
+  origversion: 3.8-1
+  status: outdated
+  maintainers:
+    - debian-science-maintainers@lists.alioth.debian.org
+    - lumin@debian.org
+  categories:
+    - misc
+  vulnerable: true
+- repo: raspbian_stable
+  subrepo: main
+  srcname: nltk
+  binnames:
+    - python3-nltk
+  visiblename: nltk
+  version: 3.9.1
+  origversion: 3.9.1-2
+  status: outdated
+  maintainers:
+    - debian-science-maintainers@lists.alioth.debian.org
+    - lumin@debian.org
+  categories:
+    - misc
+  vulnerable: true
+- repo: openkylin_2_0
+  subrepo: nile/main
+  srcname: nltk
+  binnames:
+    - python3-nltk
+  visiblename: nltk
+  version: 3.8.1
+  origversion: 3.8.1-ok2
+  status: outdated
+  maintainers:
+    - packaging@lists.openkylin.top
+    - luoyaoming@kylinos.cn
+  categories:
+    - science
+  vulnerable: true
+- repo: openkylin_2_0
+  subrepo: nile-proposed/main
+  srcname: nltk
+  binnames:
+    - python3-nltk
+  visiblename: nltk
+  version: 3.8.1
+  origversion: 3.8.1-ok2
+  status: outdated
+  maintainers:
+    - packaging@lists.openkylin.top
+    - luoyaoming@kylinos.cn
+  categories:
+    - science
+  vulnerable: true
 - repo: openkylin_3_0
   subrepo: huanghe/main
   srcname: nltk
@@ -140,6 +245,36 @@
     - luoyaoming@kylinos.cn
   categories:
     - science
+  vulnerable: true
+- repo: openkylin_3_0
+  subrepo: huanghe-proposed/main
+  srcname: nltk
+  binnames:
+    - python3-nltk
+  visiblename: nltk
+  version: 3.8.1
+  origversion: 3.8.1-ok2
+  status: outdated
+  maintainers:
+    - packaging@lists.openkylin.top
+    - luoyaoming@kylinos.cn
+  categories:
+    - science
+  vulnerable: true
+- repo: pardus_21
+  subrepo: main
+  srcname: nltk
+  binnames:
+    - python3-nltk
+  visiblename: nltk
+  version: "3.5"
+  origversion: 3.5-1
+  status: outdated
+  maintainers:
+    - debian-science-maintainers@lists.alioth.debian.org
+    - lumin@debian.org
+  categories:
+    - misc
   vulnerable: true
 - repo: apertis_v2024
   subrepo: v2024/development
@@ -253,155 +388,20 @@
   categories:
     - science
   vulnerable: true
-- repo: openkylin_2_0
-  subrepo: nile/main
-  srcname: nltk
-  binnames:
-    - python3-nltk
-  visiblename: nltk
-  version: 3.8.1
-  origversion: 3.8.1-ok2
-  status: outdated
-  maintainers:
-    - packaging@lists.openkylin.top
-    - luoyaoming@kylinos.cn
-  categories:
-    - science
-  vulnerable: true
-- repo: openkylin_2_0
-  subrepo: nile-proposed/main
-  srcname: nltk
-  binnames:
-    - python3-nltk
-  visiblename: nltk
-  version: 3.8.1
-  origversion: 3.8.1-ok2
-  status: outdated
-  maintainers:
-    - packaging@lists.openkylin.top
-    - luoyaoming@kylinos.cn
-  categories:
-    - science
-  vulnerable: true
-- repo: openkylin_3_0
-  subrepo: huanghe-proposed/main
-  srcname: nltk
-  binnames:
-    - python3-nltk
-  visiblename: nltk
-  version: 3.8.1
-  origversion: 3.8.1-ok2
-  status: outdated
-  maintainers:
-    - packaging@lists.openkylin.top
-    - luoyaoming@kylinos.cn
-  categories:
-    - science
-  vulnerable: true
-- repo: pardus_21
+- repo: deepin_25
   subrepo: main
   srcname: nltk
   binnames:
     - python3-nltk
   visiblename: nltk
-  version: "3.5"
-  origversion: 3.5-1
+  version: 3.8.1
+  origversion: 3.8.1-1
   status: outdated
   maintainers:
     - debian-science-maintainers@lists.alioth.debian.org
     - lumin@debian.org
   categories:
-    - misc
-  vulnerable: true
-- repo: parrot
-  subrepo: parrot/main
-  srcname: nltk
-  binnames:
-    - python3-nltk
-  visiblename: nltk
-  version: 3.9.1
-  origversion: 3.9.1-2
-  status: outdated
-  maintainers:
-    - debian-science-maintainers@lists.alioth.debian.org
-    - lumin@debian.org
-  categories:
-    - misc
-  vulnerable: true
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: nltk
-  binnames:
-    - python3-nltk
-  visiblename: nltk
-  version: 3.9.1
-  origversion: 3.9.1-2
-  status: outdated
-  maintainers:
-    - debian-science-maintainers@lists.alioth.debian.org
-    - lumin@debian.org
-  categories:
-    - misc
-  vulnerable: true
-- repo: pureos_byzantium
-  subrepo: byzantium/main
-  srcname: nltk
-  binnames:
-    - python3-nltk
-  visiblename: nltk
-  version: "3.5"
-  origversion: 3.5-1
-  status: outdated
-  maintainers:
-    - debian-science-maintainers@lists.alioth.debian.org
-    - lumin@debian.org
-  categories:
-    - python
-  vulnerable: true
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: nltk
-  binnames:
-    - python3-nltk
-  visiblename: nltk
-  version: 3.9.1
-  origversion: 3.9.1-2
-  status: outdated
-  maintainers:
-    - debian-science-maintainers@lists.alioth.debian.org
-    - lumin@debian.org
-  categories:
-    - python
-  vulnerable: true
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: nltk
-  binnames:
-    - python3-nltk
-  visiblename: nltk
-  version: "3.8"
-  origversion: 3.8-1
-  status: outdated
-  maintainers:
-    - debian-science-maintainers@lists.alioth.debian.org
-    - lumin@debian.org
-  categories:
-    - misc
-  vulnerable: true
-- repo: raspbian_stable
-  subrepo: main
-  srcname: nltk
-  binnames:
-    - python3-nltk
-  visiblename: nltk
-  version: 3.9.1
-  origversion: 3.9.1-2
-  status: outdated
-  maintainers:
-    - debian-science-maintainers@lists.alioth.debian.org
-    - lumin@debian.org
-  categories:
-    - misc
+    - science
   vulnerable: true
 - repo: ubuntu_14_04
   subrepo: trusty/universe
@@ -418,22 +418,6 @@
     - universe/python
   vulnerable: true
 - repo: ubuntu_16_04
-  subrepo: xenial/universe
-  srcname: nltk
-  binnames:
-    - python-nltk
-    - python3-nltk
-  visiblename: nltk
-  version: "3.1"
-  origversion: 3.1-1
-  status: outdated
-  maintainers:
-    - debian-science-maintainers@lists.alioth.debian.org
-    - debian@danielstender.com
-  categories:
-    - universe/python
-  vulnerable: true
-- repo: ubuntu_16_04
   subrepo: xenial-updates/universe
   srcname: nltk
   binnames:
@@ -445,6 +429,22 @@
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
+    - debian@danielstender.com
+  categories:
+    - universe/python
+  vulnerable: true
+- repo: ubuntu_16_04
+  subrepo: xenial/universe
+  srcname: nltk
+  binnames:
+    - python-nltk
+    - python3-nltk
+  visiblename: nltk
+  version: "3.1"
+  origversion: 3.1-1
+  status: outdated
+  maintainers:
+    - debian-science-maintainers@lists.alioth.debian.org
     - debian@danielstender.com
   categories:
     - universe/python
